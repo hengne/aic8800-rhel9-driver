@@ -205,7 +205,7 @@ show_status() {
     if [ -z "${standalone_dkms_status}" ]; then
         standalone_dkms_status="not installed"
     fi
-    integrated_dkms_status="$(dkms status -m aic8800 -v 1.0.0 2>/dev/null || true)"
+    integrated_dkms_status="$(dkms status -m aic8800 -v 1.0.1 2>/dev/null || true)"
     if [ -z "${integrated_dkms_status}" ]; then
         integrated_dkms_status="not installed"
     fi

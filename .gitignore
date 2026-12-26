@@ -12,3 +12,11 @@ aic8800_fdrv/aic8800_fdrv
 aic_load_fw/aic_load_fw
 aic_zlp_quirk/aic_zlp_quirk
 *.log
+
+# Release artifacts and packaging build outputs
+dist-v*/
+*.rpm
+*.tar.gz
+rpmbuild/
+build/
+out/

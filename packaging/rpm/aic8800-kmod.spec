@@ -6,7 +6,7 @@
 %global kmoddir kernel/drivers/net/wireless/aic8800
 
 Name:           aic8800-kmod
-Version:        1.0.0
+Version:        1.0.1
 Release:        1%{?dist}
 Summary:        Prebuilt AIC8800 USB WiFi6 kernel modules for RHEL 9
 
@@ -72,6 +72,11 @@ cp -a fw/aic8800* %{buildroot}/usr/lib/firmware/
 /usr/lib/firmware/aic8800*
 
 %changelog
+* Sat Dec 26 2026 hengne <hengne@users.noreply.github.com> - 1.0.1-1
+- RHEL 9.9 compatibility: cfg80211 key/station callbacks take struct wireless_dev
+  on kernels that carry the Linux 7.1 cfg80211 API change (RHEL 9.9 backport).
+- Prebuilt for the RHEL 9.9 kernel 5.14.0-741.38.1.el9_9.x86_64.
+
 * Wed Sep 23 2026 hengne <hengne@users.noreply.github.com> - 1.0.0-1
 - First release: prebuilt AIC8800D80 modules for RHEL/AlmaLinux/Rocky 9.
 - Legacy MCU1 firmware and automatic udev mode switching.

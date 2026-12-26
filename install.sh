@@ -21,7 +21,7 @@ readonly NC='\033[0m' # No Color
 
 # Driver configuration
 readonly DRV_NAME="aic8800"
-readonly DRV_VERSION="1.0.0"
+readonly DRV_VERSION="1.0.1"
 readonly SRC_DIR="/usr/src/${DRV_NAME}-${DRV_VERSION}"
 readonly MODULE_NAME="aic8800_fdrv"
 readonly LOG_FILE="/tmp/aic8800d80_install.log"
@@ -360,7 +360,7 @@ cleanup_legacy_bluetooth_config() {
     fi
 
     # Remove the two issue #63 diagnostic DKMS packages before the production
-    # quirk is installed as part of aic8800/1.0.0. A patched btusb may remain
+    # quirk is installed as part of aic8800/1.0.1. A patched btusb may remain
     # active in memory until reboot, but DKMS restores the distribution module
     # on disk when its test package is removed.
     for legacy_package in "btusb-aic-zlp/0.1" "aic-zlp-quirk/0.1"; do

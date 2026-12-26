@@ -18,7 +18,7 @@ BLUE='\033[0;34m'
 NC='\033[0m'
 
 DRV_NAME="aic8800"
-DRV_VERSION="1.0.0"
+DRV_VERSION="1.0.1"
 INSTALL_LOG="/tmp/aic8800d80_install.log"
 
 read_dkms_conf_value() {

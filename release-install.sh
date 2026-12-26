@@ -5,11 +5,11 @@
 # Commercial use requires a license; see COMMERCIAL-LICENSE.md
 #
 # AIC8800 USB WiFi6 driver - one-click installer for RHEL/AlmaLinux/Rocky 9
-# Downloads and installs the v1.0.0 release packages from GitHub.
+# Downloads and installs the v1.0.1 release packages from GitHub.
 #
 set -e
 
-VERSION="1.0.0"
+VERSION="1.0.1"
 BASE_URL="https://github.com/hengne/aic8800-rhel9-driver/releases/download/v${VERSION}"
 TMPDIR="$(mktemp -d)"
 trap 'rm -rf "$TMPDIR"' EXIT

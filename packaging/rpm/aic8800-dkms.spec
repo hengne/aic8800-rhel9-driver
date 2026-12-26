@@ -3,10 +3,10 @@
 # Commercial use requires a license; see COMMERCIAL-LICENSE.md
 %global debug_package %{nil}
 %global srcname aic8800
-%global srcversion 1.0.0
+%global srcversion 1.0.1
 
 Name:           aic8800-dkms
-Version:        1.0.0
+Version:        1.0.1
 Release:        1%{?dist}
 Summary:        DKMS AIC8800 USB WiFi6 driver for RHEL 9
 
@@ -66,6 +66,11 @@ fi
 /usr/lib/firmware/aic8800*
 
 %changelog
+* Sat Dec 26 2026 hengne <hengne@users.noreply.github.com> - 1.0.1-1
+- RHEL 9.9 compatibility: cfg80211 key/station callbacks take struct wireless_dev
+  on kernels that carry the Linux 7.1 cfg80211 API change (RHEL 9.9 backport).
+- No behavior change on RHEL 9.8 and earlier 9.x kernels.
+
 * Wed Sep 23 2026 hengne <hengne@users.noreply.github.com> - 1.0.0-1
 - First release: DKMS AIC8800D80 driver for RHEL/AlmaLinux/Rocky 9.
 - Auto-rebuild on kernel updates; legacy MCU1 firmware.

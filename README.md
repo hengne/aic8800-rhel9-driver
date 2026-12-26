@@ -31,15 +31,15 @@ RHEL 9 系内核（5.14 回移植内核）做了编译与 API 兼容修复，并
 
 需要 root 权限及可用的网络（用于安装依赖）。
 
-**最快方式——下载 v1.0.0 一键安装脚本**：
+**最快方式——下载 v1.0.1 一键安装脚本**：
 
 ```bash
-curl -fL https://github.com/hengne/aic8800-rhel9-driver/releases/download/v1.0.0/release-install.sh -o /tmp/release-install.sh
+curl -fL https://github.com/hengne/aic8800-rhel9-driver/releases/download/v1.0.1/release-install.sh -o /tmp/release-install.sh
 sudo bash /tmp/release-install.sh
 ```
 
 脚本会自动优先安装匹配当前内核的预编译 RPM，不匹配时改用 DKMS 包。
-也提供 [kmod / dkms RPM 及源码包下载](https://github.com/hengne/aic8800-rhel9-driver/releases/tag/v1.0.0)。
+也提供 [kmod / dkms RPM 及源码包下载](https://github.com/hengne/aic8800-rhel9-driver/releases/tag/v1.0.1)。
 
 **从源码安装**：
 
@@ -78,7 +78,7 @@ nmcli device wifi connect "<WiFi名称>" password "<密码>"
 ## 卸载
 
 ```bash
-sudo dkms remove aic8800/1.0.0 --all
+sudo dkms remove aic8800/1.0.1 --all
 sudo rm -rf /lib/firmware/aic8800* /usr/lib/udev/rules.d/aic.rules
 sudo rm -f /etc/usb_modeswitch.d/1111:1111
 ```
